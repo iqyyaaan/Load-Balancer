@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.javafxapplication1.FileManagementController"
+            style="-fx-background-color: #EDEDED;">
+
+    <VBox alignment="CENTER" spacing="20" layoutX="50" layoutY="20" prefWidth="600"
+          style="-fx-background-color: white; -fx-background-radius: 12; -fx-padding: 30;
+                 -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 12, 0, 0, 6);">
+
+        <Label text="File Management" 
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #2C3E50;"/>
+
+        <!-- File Selection -->
+        <HBox spacing="15" alignment="CENTER">
+            <Label text="Selected File:" style="-fx-font-size: 14px; -fx-text-fill: #555;"/>
+            <TextField fx:id="selectedFileTextField" prefWidth="300" editable="false"
+                       style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA; 
+                              -fx-border-radius: 8; -fx-padding: 5; -fx-font-size: 14px;"/>
+            <Button fx:id="selectFileBtn" text="Select File" onAction="#handleSelectFile"
+                    style="-fx-background-color: #5D6D7E; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+        </HBox>
+
+        <!-- File Management Buttons -->
+        <HBox spacing="15" alignment="CENTER">
+            <Button fx:id="createFileBtn" text="Create New File" onAction="#handleCreateFile"
+                    style="-fx-background-color: #6C7A89; -fx-text-fill: white;
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+
+            <Button fx:id="editFileBtn" text="Edit File" onAction="#handleEditFile" disable="true"
+                    style="-fx-background-color: #AAB7B8; -fx-text-fill: white;
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+
+            <Button fx:id="deleteFileBtn" text="Delete File" onAction="#handleDeleteFile" disable="true"
+                    style="-fx-background-color: #A93226; -fx-text-fill: white;
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+
+            <Button fx:id="shareFileBtn" text="Share File" onAction="#handleShareFile"
+                    style="-fx-background-color: #566573; -fx-text-fill: white;
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+        </HBox>
+
+        <!-- Navigation Buttons -->
+        <HBox spacing="20" alignment="CENTER">
+            <Button fx:id="backBtn" text="Back to Dashboard" onAction="#handleBack"
+                    style="-fx-background-color: #A93226; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+
+            <Button fx:id="viewSharedFilesBtn" text="View Shared Files" onAction="#handleViewSharedFiles"
+                    style="-fx-background-color: #4A5A6F; -fx-text-fill: white;
+                           -fx-font-size: 14px; -fx-background-radius: 15; -fx-padding: 10 20;"/>
+    
+        </HBox>
+    </VBox>
+</AnchorPane>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.javafxapplication1.RoleSelectionController"
+            style="-fx-background-color: #EDEDED;">
+
+    <VBox alignment="CENTER" spacing="25" layoutX="50" layoutY="20" prefWidth="500"
+          style="-fx-background-color: white; -fx-background-radius: 12; -fx-padding: 40;
+                 -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 12, 0, 0, 6);">
+
+        <!-- Title -->
+        <Text text="Select User Role" 
+              style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #2C3E50;" />
+
+        <!-- Role Selection Buttons -->
+        <VBox spacing="20" alignment="CENTER">
+            <Button fx:id="standardUserBtn" text="Standard User" onAction="#handleStandardUser"
+                    style="-fx-background-color: #6C7A89; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 12 40; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 5, 0, 0, 2);"/>
+
+            <Button fx:id="adminUserBtn" text="Admin User" onAction="#handleAdminUser"
+                    style="-fx-background-color: #4A5A6F; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 12 40; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 5, 0, 0, 2);"/>
+        </VBox>
+    </VBox>
+</AnchorPane>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.javafxapplication1.SecondaryController"
+            style="-fx-background-color: #EDEDED;">
+
+    <VBox alignment="TOP_CENTER" spacing="20" layoutX="50" layoutY="20" prefWidth="550"
+          style="-fx-background-color: white; -fx-background-radius: 12; -fx-padding: 30;
+                 -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 12, 0, 0, 6);">
+
+        <!-- Title -->
+        <Text text="User Dashboard" 
+              style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #2C3E50;" />
+
+        <!-- Username Display -->
+        <HBox spacing="10" alignment="CENTER">
+            <Label text="Logged in as:" 
+                   style="-fx-font-size: 12px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
+            <TextField fx:id="userTextField" editable="false" prefWidth="300"
+                       style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA; 
+                              -fx-border-radius: 8; -fx-padding: 5; -fx-font-size: 12px;"/>
+        </HBox>
+
+        <!-- User Table (Auto-fit inside the window) -->
+        <TableView fx:id="dataTableView" prefHeight="150" prefWidth="500">
+            <columns>
+                <TableColumn fx:id="userColumn" text="Username" prefWidth="250"/>
+                <TableColumn fx:id="passColumn" text="Hashed Password" prefWidth="250"/>
+            </columns>
+        </TableView>
+
+        <!-- Update Password Section -->
+        <VBox spacing="15" alignment="CENTER">
+            <GridPane hgap="15" vgap="15" alignment="CENTER">
+                <Label text="New Password:" 
+                       style="-fx-font-size: 12px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
+                <PasswordField fx:id="newPasswordField" prefWidth="250"
+                               style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA; 
+                                      -fx-border-radius: 8; -fx-padding: 5; -fx-font-size: 12px;"/>
+            </GridPane>
+
+            <Button fx:id="updateUserBtn" text="Update Password" onAction="#handleUpdateUser"
+                    style="-fx-background-color: #6C7A89; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 10 25; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+        </VBox>
+
+        <!-- Delete Account & Logout Buttons -->
+        <HBox spacing="40" alignment="CENTER">
+            <Button fx:id="deleteUserBtn" text="Delete Account" onAction="#handleDeleteUser"
+                    style="-fx-background-color: #A93226; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 10 25; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+
+            <Button fx:id="logoutBtn" text="Logout" onAction="#handleLogout"
+                    style="-fx-background-color: #4A5A6F; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 10 25; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+            
+            <Button fx:id="selectFileBtn" text="Select File" onAction="#handleSelectFile"
+                    style="-fx-background-color: #5D6D7E; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 10 25; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+        
+
+        </HBox>
+
+    </VBox>
+</AnchorPane>

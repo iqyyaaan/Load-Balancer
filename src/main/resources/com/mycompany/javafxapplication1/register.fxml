@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.javafxapplication1.RegisterController"
+            style="-fx-background-color: #EDEDED;">
+
+    <VBox alignment="CENTER" spacing="20" layoutX="50" layoutY="20" prefWidth="500"
+          style="-fx-background-color: white; -fx-background-radius: 12; -fx-padding: 40;
+                 -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 12, 0, 0, 6);">
+
+        <!-- Title -->
+        <Text text="Register New Account" 
+              style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #2C3E50;" />
+
+        <!-- Input Fields -->
+        <VBox spacing="15" alignment="CENTER">
+            <VBox spacing="5" alignment="CENTER_LEFT">
+                <Label text="Username:" 
+                       style="-fx-font-size: 14px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
+                <TextField fx:id="userTextField" prefWidth="300"
+                           style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA;
+                                  -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px;"/>
+            </VBox>
+
+            <VBox spacing="5" alignment="CENTER_LEFT">
+                <Label text="Password:" 
+                       style="-fx-font-size: 14px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
+                <PasswordField fx:id="passPasswordField" prefWidth="300"
+                               style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA;
+                                      -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px;"/>
+            </VBox>
+
+            <VBox spacing="5" alignment="CENTER_LEFT">
+                <Label text="Confirm Password:" 
+                       style="-fx-font-size: 14px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
+                <PasswordField fx:id="rePassPasswordField" prefWidth="300"
+                               style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA;
+                                      -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px;"/>
+            </VBox>
+        </VBox>
+
+        <!-- Buttons Section -->
+        <HBox spacing="25" alignment="CENTER">
+            <Button fx:id="registerBtn" text="Register" onAction="#registerBtnHandler"
+                    style="-fx-background-color: #6C7A89; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 10 25; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+
+            <Button fx:id="backLoginBtn" text="Back to Login" onAction="#backLoginBtnHandler"
+                    style="-fx-background-color: #4A5A6F; -fx-text-fill: white; 
+                           -fx-font-size: 14px; -fx-font-weight: bold;
+                           -fx-background-radius: 20; -fx-padding: 10 25; 
+                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+        </HBox>
+
+    </VBox>
+</AnchorPane>

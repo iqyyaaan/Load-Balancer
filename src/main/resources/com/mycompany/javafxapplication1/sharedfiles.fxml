@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.javafxapplication1.SharedFilesController"
+            style="-fx-background-color: #EDEDED;">
+    
+    <VBox spacing="20" alignment="TOP_CENTER" layoutX="50" layoutY="20" prefWidth="550"
+          style="-fx-background-color: white; -fx-background-radius: 12; -fx-padding: 30;
+                 -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 12, 0, 0, 6);">
+        
+        <!-- Title -->
+        <Label text="Shared Files" 
+               style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2C3E50;" />
+        
+        <!-- Shared Files List -->
+        <ListView fx:id="sharedFilesListView" prefHeight="200" prefWidth="500"
+                  style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA; 
+                         -fx-border-radius: 10; -fx-padding: 5;"/>
+        
+        <!-- Edit Shared File Button -->
+        <Button fx:id="editSharedFileBtn" text="Open File" onAction="#handleOpenSharedFile"
+                style="-fx-background-color: #5D6D7E; -fx-text-fill: white; 
+                       -fx-font-size: 14px; -fx-font-weight: bold;
+                       -fx-background-radius: 20; -fx-padding: 10 25; 
+                       -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+        
+        <!-- Back to File Management -->
+        <Button fx:id="backToFileManagementBtn" text="Back" onAction="#handleBack"
+                style="-fx-background-color: #A93226; -fx-text-fill: white; 
+                       -fx-font-size: 14px; -fx-font-weight: bold;
+                       -fx-background-radius: 20; -fx-padding: 10 25; 
+                       -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+    
+    </VBox>
+</AnchorPane>
