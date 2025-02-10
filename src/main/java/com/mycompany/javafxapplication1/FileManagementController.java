@@ -1,5 +1,12 @@
 package com.mycompany.javafxapplication1;
 
+import java.util.logging.Level;
+import java.util.logging.Logger;
+import com.mycompany.loadbalancer.TerminalController;
+import com.jcraft.jsch.*;
+import com.mycompany.loadbalancer.LoadBalancer;
+import com.mycompany.loadbalancer.RemoteTerminal;
+import com.mycompany.loadbalancer.ScpTransfer;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -8,20 +15,30 @@ import javafx.scene.control.*;
 import javafx.stage.FileChooser;
 import javafx.stage.Stage;
 import java.io.*;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import javafx.collections.ObservableList;
 
 public class FileManagementController {
+    
+     private LoadBalancer loadBalancer = new LoadBalancer();
+     private static final Logger LOGGER = Logger.getLogger(FileManagementController.class.getName());
+
 
     @FXML
     private TextField selectedFileTextField;
     
     @FXML
-private Button viewSharedFilesBtn;
+private ListView<String> selectedFilesListView;
+    
+    private List<File> selectedFiles = new ArrayList<>();
+
     
     @FXML
-private Button viewLoadBalancerBtn;
+private Button viewSharedFilesBtn;
+    
+  
 
     
     
@@ -36,69 +53,77 @@ private Button shareFileBtn;
 
 
     @FXML
-    private Button editFileBtn, deleteFileBtn;
+    private Button editFileBtn, deleteFileBtn, uploadFileBtn, downloadFileBtn, startProcessingBtn, checkHealthBtn, openTerminalBtn;
+
 
     private File selectedFile;
     
     @FXML
 private Button backBtn;
 
+
 @FXML
 private void handleSelectFile() {
     FileChooser fileChooser = new FileChooser();
-    fileChooser.setTitle("Select a File");
+    fileChooser.setTitle("Select Files");
     fileChooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("Text Files", "*.txt"));
 
     String loggedInUser = App.getLoggedInUser();
     String userRole = App.getUserRole();
 
-    File file = fileChooser.showOpenDialog(null);
+    List<File> files = fileChooser.showOpenMultipleDialog(null); // Allow multiple file selection
+    
 
-    if (file != null) {
-        selectedFile = file;
-        selectedFileTextField.setText(file.getName());
-
+    if (files != null && !files.isEmpty()) {
+        selectedFiles.clear(); // Clear previous selections
+        selectedFiles.addAll(files);
+        selectedFilesListView.getItems().clear(); // Clear UI ListView before adding new selections
+         
+        selectedFile = files.get(0);
         DB database = new DB();
 
-        // Admins always have full access
-        if (userRole.equalsIgnoreCase("admin")) {
-            editFileBtn.setDisable(false);
-            deleteFileBtn.setDisable(false);
-            showFileContent(selectedFile, false);
-            return;
-        }
+        for (File file : files) {
+            selectedFilesListView.getItems().add(file.getName()); // Display in ListView
+            
+            String metadata = database.getFileMetadata(file.getName());
+            System.out.println("Metadata Retrieved: " + metadata);
 
-        // Check if the file belongs to the logged-in user
-        if (file.getName().startsWith(loggedInUser + "_")) {
-            editFileBtn.setDisable(false);
-            deleteFileBtn.setDisable(false);
-            showFileContent(selectedFile, false);
-            return;
-        }
+            // Admins always have full access
+            if (userRole.equalsIgnoreCase("admin")) {
+                editFileBtn.setDisable(false);
+                deleteFileBtn.setDisable(false);
+                continue; // Skip other checks for admin
+            }
 
-        // Check if the file is shared with the user
-        String permissions = database.getFilePermissions(file.getName(), loggedInUser);
+            // Check if the file belongs to the logged-in user
+            if (file.getName().startsWith(loggedInUser + "_")) {
+                editFileBtn.setDisable(false);
+                deleteFileBtn.setDisable(false);
+                continue;
+            }
 
-        if (permissions == null) {
-            showAlert("Access Denied", "You do not have permission to access this file.");
-            return;
-        }
+            // Check if the file is shared with the user
+            String permissions = database.getFilePermissions(file.getName(), loggedInUser);
 
-        boolean canWrite = permissions.equalsIgnoreCase("Write") || permissions.equalsIgnoreCase("Read & Write");
+            if (permissions == null) {
+                showAlert("Access Denied", "You do not have permission to access: " + file.getName());
+                selectedFiles.remove(file); // Remove from selected list
+                continue;
+            }
 
-        if (!canWrite) {
-            editFileBtn.setDisable(true);
-            deleteFileBtn.setDisable(true);
-            showFileContent(selectedFile, true);
-            showAlert("Read-Only Access", "You can only read this file.");
-        } else {
-            editFileBtn.setDisable(false);
-            deleteFileBtn.setDisable(false);
-            showFileContent(selectedFile, false);
+            boolean canWrite = permissions.equalsIgnoreCase("Write") || permissions.equalsIgnoreCase("Read & Write");
+
+            if (!canWrite) {
+                editFileBtn.setDisable(true);
+                deleteFileBtn.setDisable(true);
+                showAlert("Read-Only Access", "You can only read: " + file.getName());
+            } else {
+                editFileBtn.setDisable(false);
+                deleteFileBtn.setDisable(false);
+            }
         }
     }
 }
-
 
 
 
@@ -189,6 +214,11 @@ private void handleCreateFile() {
             showAlert("Error", "No file selected.");
             return;
         }
+        
+        if (!selectedFile.exists()) {
+        showAlert("Error", "Selected file does not exist.");
+        return;
+    }
 
         TextArea textArea = new TextArea();
         textArea.setWrapText(true);
@@ -225,38 +255,40 @@ private void handleCreateFile() {
         });
     }
 
-  @FXML
+ @FXML
 private void handleDeleteFile() {
-    if (selectedFile == null) {
-        showAlert("Error", "No file selected.");
-        return;
-    }
+    TextInputDialog dialog = new TextInputDialog();
+    dialog.setTitle("Delete File");
+    dialog.setHeaderText("Enter the file name to delete:");
+    dialog.setContentText("Filename:");
 
-    String userRole = App.getUserRole();
-    String loggedInUser = App.getLoggedInUser();
+    DB database = new DB();
 
-    // Standard users can only delete files they created
-    if (userRole.equalsIgnoreCase("standard") && !selectedFile.getName().startsWith(loggedInUser)) {
-        showAlert("Permission Denied", "You can only delete files you created.");
-        return;
-    }
+    dialog.showAndWait().ifPresent(fileName -> {
+        LOGGER.info("User requested to delete file: " + fileName);
 
-    Alert alert = new Alert(Alert.AlertType.CONFIRMATION, "Are you sure you want to delete this file?",
-            ButtonType.YES, ButtonType.NO);
-    alert.showAndWait().ifPresent(response -> {
-        if (response == ButtonType.YES) {
-            if (selectedFile.delete()) {
-                showAlert("Success", "File deleted successfully.");
-                selectedFileTextField.clear();
-                editFileBtn.setDisable(true);
-                deleteFileBtn.setDisable(true);
-            } else {
-                showAlert("Error", "Could not delete file.");
+        boolean success = loadBalancer.deleteFile(fileName);
+        if (success) {
+            LOGGER.info("File successfully deleted from Load Balancer: " + fileName);
+
+            try {
+                database.deleteFileMetadata(fileName);
+                LOGGER.info("File metadata deleted from databases: " + fileName);
+
+                database.synchronizeDatabases();
+                LOGGER.info("Databases synchronized successfully after file deletion.");
+                
+                showAlert("Success", "File deleted and databases synchronized.");
+            } catch (Exception e) {
+                LOGGER.log(Level.SEVERE, "Error deleting file metadata or synchronizing databases.", e);
+                showAlert("Error", "File deleted, but database synchronization failed.");
             }
+
+        } else {
+            LOGGER.warning("File deletion failed: " + fileName);
+            showAlert("Error", "File not found or deletion failed.");
         }
     });
-    
-
 }
 
 
@@ -354,16 +386,55 @@ private void handleViewSharedFiles() {
 
 @FXML
 private void handleUploadFile() {
-    FileChooser fileChooser = new FileChooser();
-    fileChooser.setTitle("Select a File to Upload");
-
-    File file = fileChooser.showOpenDialog(null);
-
-    if (file != null) {
-        handleFileRequest(file);
-    } else {
+    if (selectedFiles.isEmpty()) {
         showAlert("Error", "No file selected.");
+        LOGGER.warning("Upload Attempt Failed: No file selected.");
+        return;
     }
+
+    DB database = new DB();
+    String owner = App.getLoggedInUser();
+    String permissions = "Read & Write"; // Default permissions
+    String userRole = App.getUserRole();
+    
+
+    for (File file : selectedFiles) {
+        String filePath = file.getAbsolutePath();
+        String fileName = file.getName();
+
+        // Log file selection
+        LOGGER.info("File selected for upload: " + fileName + " | Path: " + filePath);
+
+        try {
+            // Dynamically choose a storage container
+            String assignedContainer = loadBalancer.getNextStorageContainer(loadBalancer.determineBestAlgorithm(), fileName);
+            if (assignedContainer == null) {
+                showAlert("Error", "No available storage containers.");
+                return;
+            }
+
+            // Add file to Load Balancer's queue and assign a container
+            loadBalancer.addToWaitingQueue(filePath, userRole);
+            LOGGER.info("File assigned to container: " + assignedContainer);
+
+            // Store metadata in database
+            database.addFileMetadata(fileName, owner, permissions);
+            LOGGER.info("File metadata stored: " + fileName + " | Owner: " + owner + " | Permissions: " + permissions);
+
+            sendToTerminal("Uploading file: " + fileName);
+        } catch (Exception e) {
+            LOGGER.severe("Error while uploading file " + fileName + ": " + e.getMessage());
+        }
+    }
+
+    try {
+        database.synchronizeDatabases();
+        LOGGER.info("Databases synchronized successfully after file upload.");
+    } catch (Exception e) {
+        LOGGER.severe("Database synchronization failed after file upload: " + e.getMessage());
+    }
+
+    showAlert("Success", "Files uploaded and databases synchronized.");
 }
 
 
@@ -419,7 +490,117 @@ private void sendFileRequest(String storageURL, String fileName) {
         showAlert("Error", "Failed to send request to Load Balancer.");
     }
 }
+
+@FXML
+private void handleDownloadFile() {
+    TextInputDialog dialog = new TextInputDialog();
+    dialog.setTitle("Download File");
+    dialog.setHeaderText("Enter the file name to download:");
+    dialog.setContentText("Filename:");
+
+    dialog.showAndWait().ifPresent(fileName -> {
+        long startTime = System.currentTimeMillis();
+        boolean success = loadBalancer.downloadFile(fileName);
+        long endTime = System.currentTimeMillis();
+        if (success) {
+            sendToTerminal("Downloaded file: " + fileName);
+            LOGGER.info("File downloaded successfully: " + fileName);
+            showAlert("Success", "File downloaded successfully!");
+        } else {
+            LOGGER.severe("File download failed: " + fileName);
+            showAlert("Error", "File not found in any container.");
+        }
+    });
 }
+
+
+    @FXML
+private void handleStartProcessing() {
+    String schedulingAlgorithm = "ROUND_ROBIN"; // You can modify this if needed
+    LoadBalancer.TrafficLevel trafficLevel = loadBalancer.getTrafficLevel();
+    
+    loadBalancer.applyAgingMechanism();
+    loadBalancer.processFilesWithSemaphore();
+
+
+    loadBalancer.processFilesAutomatically(schedulingAlgorithm, trafficLevel);
+    
+    showAlert("Processing Started", "Files are being processed using " + schedulingAlgorithm);
+}
+
+
+@FXML
+private void handleCheckHealth() {
+    StringBuilder healthStatus = new StringBuilder("Container Health Status:\n");
+
+    for (String container : loadBalancer.getStorageContainers()) {
+        boolean healthy = loadBalancer.isContainerHealthy(container);
+        healthStatus.append(container).append(": ").append(healthy ? "Healthy ✅" : "Down ❌").append("\n");
+    }
+
+    showAlert("Health Check", healthStatus.toString());
+}
+
+@FXML
+private void handleOpenTerminal() {
+    RemoteTerminal.listAndOpenContainerTerminal();
+    try {
+       FXMLLoader loader = new FXMLLoader(ClassLoader.getSystemResource("com/mycompany/loadbalancer/terminal.fxml"));
+
+        Parent root = loader.load();
+        Stage stage = new Stage();
+        stage.setTitle("Terminal Emulator");
+        stage.setScene(new Scene(root));
+        stage.show();
+    } catch (IOException e) {
+        e.printStackTrace();
+        showAlert("Error", "Failed to open terminal.");
+    }
+}
+
+private void sendToTerminal(String message) {
+    try {
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("com/mycompany/loadbalancer/terminal.fxml"));
+        if (loader.getLocation() == null) {
+            System.out.println("Done.");
+            return;
+        }
+
+        Parent root = loader.load();
+        TerminalController terminalController = loader.getController();
+
+        if (terminalController != null) {
+            terminalController.appendMessage(message); // Send message to Terminal
+        } else {
+            System.out.println("TerminalController is null. Message not sent.");
+        }
+    } catch (IOException e) {
+        e.printStackTrace();
+        System.out.println("IOException while loading terminal.fxml: " + e.getMessage());
+    }
+}
+
+@FXML
+public void initialize() {
+    // Ensure the ListView updates the selectedFile when an item is clicked
+    selectedFilesListView.getSelectionModel().selectedItemProperty().addListener((observable, oldValue, newValue) -> {
+        if (newValue != null) {
+            for (File file : selectedFiles) {
+                if (file.getName().equals(newValue)) {
+                    selectedFile = file;
+                    System.out.println("Selected file updated: " + selectedFile.getAbsolutePath());
+                    return;
+                }
+            }
+        }
+    });
+}
+
+
+}
+
+
+
 
 
     

@@ -61,6 +61,8 @@ private static void loadSession() {
 @Override
 public void start(Stage stage) throws IOException {
     DB database = new DB();
+    database.synchronizeDatabases();
+    database.startAutoSync();
     
     // Ensure required tables exist
     database.createTable();           // Creates Users table if not exists

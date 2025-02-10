@@ -1,64 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
-<?import javafx.scene.text.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 
-<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.mycompany.javafxapplication1.RegisterController"
-            style="-fx-background-color: #EDEDED;">
-
-    <VBox alignment="CENTER" spacing="20" layoutX="50" layoutY="20" prefWidth="500"
-          style="-fx-background-color: white; -fx-background-radius: 12; -fx-padding: 40;
-                 -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 12, 0, 0, 6);">
-
+<AnchorPane style="-fx-background-color: linear-gradient(to bottom, #0C0F1A, #161B30);" xmlns="http://javafx.com/javafx/22.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.javafxapplication1.RegisterController">
+    
+    <!-- Main UI Container -->
+    <VBox alignment="CENTER" layoutX="1.0" layoutY="1.0" prefHeight="497.0" prefWidth="645.0" spacing="20" style="-fx-background-color: rgba(20, 25, 40, 0.95); -fx-background-radius: 15;                   -fx-padding: 20; -fx-effect: dropshadow(three-pass-box, rgba(0, 200, 255, 0.2), 10, 0, 0, 6);                   -fx-border-color: #00C8FF; -fx-border-width: 1.5px; -fx-border-radius: 15;">
+        
         <!-- Title -->
-        <Text text="Register New Account" 
-              style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #2C3E50;" />
-
-        <!-- Input Fields -->
-        <VBox spacing="15" alignment="CENTER">
-            <VBox spacing="5" alignment="CENTER_LEFT">
-                <Label text="Username:" 
-                       style="-fx-font-size: 14px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
-                <TextField fx:id="userTextField" prefWidth="300"
-                           style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA;
-                                  -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px;"/>
-            </VBox>
-
-            <VBox spacing="5" alignment="CENTER_LEFT">
-                <Label text="Password:" 
-                       style="-fx-font-size: 14px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
-                <PasswordField fx:id="passPasswordField" prefWidth="300"
-                               style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA;
-                                      -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px;"/>
-            </VBox>
-
-            <VBox spacing="5" alignment="CENTER_LEFT">
-                <Label text="Confirm Password:" 
-                       style="-fx-font-size: 14px; -fx-text-fill: #555; -fx-font-weight: bold;"/>
-                <PasswordField fx:id="rePassPasswordField" prefWidth="300"
-                               style="-fx-background-color: #F9F9F9; -fx-border-color: #DADADA;
-                                      -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px;"/>
-            </VBox>
-        </VBox>
-
+        <Label style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #00C8FF;" text="Register New Account" />
+        
+        <!-- Username Input -->
+        <TextField fx:id="userTextField" prefWidth="250" promptText="Username" style="-fx-background-color: rgba(15, 20, 35, 0.9); -fx-border-color: #00C8FF;                            -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px; -fx-text-fill: white;" />
+        
+        <!-- Password Input -->
+        <PasswordField fx:id="passPasswordField" prefWidth="250" promptText="Password" style="-fx-background-color: rgba(15, 20, 35, 0.9); -fx-border-color: #00C8FF;                                -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px; -fx-text-fill: white;" />
+        
+        <!-- Confirm Password Input -->
+        <PasswordField fx:id="rePassPasswordField" prefWidth="250" promptText="Confirm Password" style="-fx-background-color: rgba(15, 20, 35, 0.9); -fx-border-color: #00C8FF;                                -fx-border-radius: 10; -fx-padding: 8; -fx-font-size: 14px; -fx-text-fill: white;" />
+        
         <!-- Buttons Section -->
-        <HBox spacing="25" alignment="CENTER">
-            <Button fx:id="registerBtn" text="Register" onAction="#registerBtnHandler"
-                    style="-fx-background-color: #6C7A89; -fx-text-fill: white; 
-                           -fx-font-size: 14px; -fx-font-weight: bold;
-                           -fx-background-radius: 20; -fx-padding: 10 25; 
-                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
-
-            <Button fx:id="backLoginBtn" text="Back to Login" onAction="#backLoginBtnHandler"
-                    style="-fx-background-color: #4A5A6F; -fx-text-fill: white; 
-                           -fx-font-size: 14px; -fx-font-weight: bold;
-                           -fx-background-radius: 20; -fx-padding: 10 25; 
-                           -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 5, 0, 0, 2);"/>
+        <HBox alignment="CENTER" spacing="20">
+            <Button fx:id="registerBtn" onAction="#registerBtnHandler" style="-fx-background-color: #00C8FF; -fx-text-fill: black;                             -fx-font-size: 14px; -fx-font-weight: bold;                            -fx-background-radius: 10; -fx-padding: 10 30;" text="Register" />
+            
+            <Button fx:id="backLoginBtn" onAction="#backLoginBtnHandler" style="-fx-background-color: #A93226; -fx-text-fill: white;                             -fx-font-size: 14px; -fx-font-weight: bold;                            -fx-background-radius: 10; -fx-padding: 10 30;" text="Back to Login" />
         </HBox>
-
+        
     </VBox>
 </AnchorPane>

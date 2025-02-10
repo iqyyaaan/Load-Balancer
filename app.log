@@ -1,0 +1,1680 @@
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:39:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:40:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:40:14 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:40:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:40:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:40:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:40:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:41:37 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:41:37 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:41:39 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:41:39 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:41:39 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:41:39 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:42:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:42:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:42:34 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:42:35 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:42:45 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=admin, Role=Admin (MySQL)
+Feb 12, 2025 4:42:45 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=admin, Role=Admin -> Success
+Feb 12, 2025 4:42:45 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:42:45 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:49:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:49:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 4:59:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 4:59:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:09:48 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:09:48 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:19:48 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:19:49 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:25:15 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:28:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:28:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:28:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:28:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 5:28:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 5:28:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 6:38:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 6:38:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 6:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 6:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 6:58:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 6:58:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 7:08:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 7:08:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 7:18:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 7:18:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 7:28:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 7:28:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 7:38:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 7:38:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 7:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 7:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 7:58:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 7:58:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:08:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:08:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:18:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:18:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:28:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:28:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:38:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:38:14 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:58:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:58:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:08:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:08:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:18:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:18:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:28:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:28:14 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:38:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:38:14 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:48:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:48:14 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:58 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:58 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:26:58 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:26:58 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:36:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:36:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:46:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:46:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 8:56:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 8:56:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:06:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:06:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:16:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:16:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:36:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:36:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:46:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:46:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 9:56:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 9:56:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 10:06:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 10:06:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 10:16:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 10:16:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 10:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 10:26:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 10:36:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 10:36:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 10:46:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 10:46:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 10:56:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 10:56:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 11:06:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 11:06:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 11:16:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 11:16:47 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 12, 2025 11:52:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 12, 2025 11:52:03 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 1:12:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 1:12:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 1:22:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 1:22:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 1:32:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 1:32:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 1:42:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 1:42:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 1:52:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 1:52:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 2:02:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 2:02:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 2:12:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 2:12:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 2:22:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 2:22:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 2:32:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 2:32:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 2:55:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 2:55:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 3:05:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 3:05:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 3:15:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 3:15:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 3:46:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 3:46:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 3:56:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 3:56:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:06:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:06:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:16:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:16:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:26:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:26:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:36:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:36:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:46:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:46:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 4:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 5:06:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 5:06:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 5:16:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 5:16:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 5:26:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 5:26:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 5:36:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 5:36:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 5:46:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 5:46:37 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 5:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 5:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:06:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:06:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:09:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:09:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:10:23 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:10:23 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:10:49 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:10:49 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:11:07 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:11:07 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:19:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:19:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 6:29:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 6:29:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 7:23:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 7:23:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 7:33:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 7:33:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 7:43:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 7:43:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 7:53:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 7:53:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:03:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:03:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:13:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:13:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:28 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:25:47 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:25:47 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:35:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:35:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:45:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:45:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 8:55:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 8:55:05 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:10 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:10 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:12 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:12 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:12 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:12 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:21 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:20:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:20:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:21:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:21:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:21:59 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:21:59 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:30:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:30:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:40:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:40:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 12:50:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 12:50:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:52 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:52 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:52 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:53 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:47:58 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:47:58 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:00 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:00 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:00 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:00 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:48:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:48:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:07 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:07 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:33 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:34 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:36 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:36 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:36 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:36 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:36 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:36 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:37 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:37 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:37 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:37 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:49:40 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:49:40 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 10:57:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 10:57:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 11:07:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 11:07:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 11:17:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 11:17:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 11:27:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 11:27:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 11:37:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 11:37:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 11:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 11:47:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 13, 2025 11:57:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 13, 2025 11:57:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:07:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:07:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:17:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:17:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:27:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:27:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:37:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:37:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:47:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:47:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:57:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:57:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:07:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:07:26 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:36:08 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:36:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:46:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:46:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:56:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:56:09 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:29:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:30:00 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:39:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:40:00 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:49:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 2:50:00 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 2:59:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:00:00 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:09:59 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:10:00 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:24:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:24:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:34:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:34:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:44:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:44:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:54:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:54:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 4:06:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 4:06:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 4:16:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 4:16:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 4:26:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 4:26:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 4:36:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 4:36:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 4:46:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 4:46:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 4:56:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 4:56:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 5:06:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 5:06:42 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 5:18:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 5:18:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 5:28:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 5:28:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 5:38:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 5:38:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 5:48:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 5:48:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 5:58:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 5:58:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 6:08:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 6:08:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 6:18:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 6:18:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:37 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:37 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:40 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:40 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:40 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:40 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:06:48 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:06:48 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:07:32 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:16:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:16:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:26:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:26:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:36:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:36:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:46:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:46:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 9:56:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 9:56:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 10:06:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 10:06:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 10:16:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 10:16:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 10:26:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 10:26:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 10:36:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 10:36:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 10:46:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 10:46:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 10:56:19 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 10:56:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:42:10 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:42:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:42:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:42:16 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:42:23 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=admin, Role=Admin (MySQL)
+Feb 14, 2025 11:42:23 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=admin, Role=Admin -> Success
+Feb 14, 2025 11:42:23 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:42:23 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 11:52:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 11:52:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:02:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:02:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:12:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:12:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:22:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:22:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:32:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:32:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:42:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:42:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:46:18 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:46:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:46:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:46:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:46:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:46:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:46:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:46:20 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:46:23 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:46:23 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 12:56:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 12:56:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:06:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:06:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 1:16:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 1:16:19 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:03:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:03:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:03:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:03:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:03:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:03:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:03:57 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:03:57 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:04:06 PM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=Admin, Role=Admin (MySQL)
+Feb 14, 2025 3:04:06 PM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=Admin, Role=Admin -> Success
+Feb 14, 2025 3:04:06 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:04:07 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:04:07 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:04:07 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 14, 2025 3:04:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 14, 2025 3:04:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:30:49 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:30:50 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:30:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:30:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:31:11 PM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=Admin, Role=Admin (MySQL)
+Feb 15, 2025 6:31:11 PM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=Admin, Role=Admin -> Success
+Feb 15, 2025 6:31:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:31:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:31:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:31:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:31:28 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:31:28 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:00 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:01 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:32:43 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:33:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:33:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:33:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:33:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:33:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:33:26 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:33:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:33:38 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 15, 2025 6:33:49 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 15, 2025 6:33:49 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:36:03 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:36:55 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:36:55 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:12 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=Admin, Role=Admin (MySQL)
+Feb 18, 2025 12:37:12 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=Admin, Role=Admin -> Success
+Feb 18, 2025 12:37:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:12 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:20 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:47 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:47 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:37:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:38:29 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:38:29 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:38:29 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:38:29 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:38:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:38:41 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:38:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:38:51 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:39:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:39:11 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:39:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:39:25 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 18, 2025 12:40:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 18, 2025 12:40:13 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 19, 2025 6:40:24 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 19, 2025 6:40:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 19, 2025 6:40:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 19, 2025 6:40:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 19, 2025 6:40:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 19, 2025 6:40:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 19, 2025 6:50:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 19, 2025 6:50:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 19, 2025 7:00:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 19, 2025 7:00:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 19, 2025 7:10:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 19, 2025 7:10:25 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 10:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 11:06:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 11:06:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 11:16:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 11:16:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 11:26:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 11:26:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 11:36:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 11:36:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 11:46:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 11:46:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 20, 2025 11:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 20, 2025 11:56:54 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 12:06:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 12:06:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 12:16:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 12:16:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 12:26:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 12:26:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 12:36:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 12:36:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 12:46:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 12:46:54 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 2:26:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 2:26:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 2:36:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 2:36:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 2:46:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 2:46:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 2:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 2:56:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 3:06:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 3:06:36 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:23 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:27 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:43 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=admin, Role=Admin (MySQL)
+Feb 21, 2025 11:36:43 AM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=admin, Role=Admin -> Success
+Feb 21, 2025 11:36:43 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:43 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:43 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:43 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:45 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:45 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:57 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:57 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:36:57 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:36:57 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 21, 2025 11:46:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 21, 2025 11:46:24 AM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:56:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:10 PM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Successful: User=admin, Role=Admin (MySQL)
+Feb 25, 2025 2:57:10 PM com.mycompany.javafxapplication1.DB validateUser
+INFO: Login Attempt: Username=admin, Role=Admin -> Success
+Feb 25, 2025 2:57:10 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:11 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:27 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:27 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:39 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:57:42 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:58:18 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:58:18 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:58:18 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:58:18 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:58:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:58:56 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 2:59:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 2:59:35 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:00:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:00:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:00:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:00:08 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:06:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:06:55 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:25:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:25:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:35:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:35:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:45:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:45:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 3:55:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 3:55:32 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 4:14:04 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 4:14:04 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 4:35:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 4:35:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 4:45:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 4:45:02 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 4:58:16 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 4:58:16 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 6:13:30 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 6:13:30 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 6:16:29 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 6:16:29 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 25, 2025 6:16:29 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 25, 2025 6:16:29 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:16:44 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:16:44 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:16:44 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:16:44 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:16:44 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:16:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:16:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:16:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:16:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:16:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:26:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:26:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.
+Feb 27, 2025 3:36:44 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Starting database synchronization...
+Feb 27, 2025 3:36:45 PM com.mycompany.javafxapplication1.DB synchronizeDatabases
+INFO: Database synchronization completed.

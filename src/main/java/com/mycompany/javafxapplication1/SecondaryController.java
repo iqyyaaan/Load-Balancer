@@ -1,5 +1,6 @@
 package com.mycompany.javafxapplication1;
 
+import com.mycompany.loadbalancer.LoadBalancer;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -11,6 +12,8 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
 public class SecondaryController {
+    
+    private LoadBalancer loadBalancer = new LoadBalancer();
   
 
     @FXML
@@ -226,9 +229,18 @@ private void handleSelectFile() {
         stage.setScene(scene);
         stage.setTitle("File Management");
         stage.show();
+
+        // ✅ Show Load Balancer Queue Info
+        String queueStatus = "Waiting Queue: " + loadBalancer.getWaitingQueue() + "\n" +
+                             "Processing Queue: " + loadBalancer.getProcessingQueue() + "\n" +
+                             "Ready Queue: " + loadBalancer.getReadyQueue();
+        System.out.println(queueStatus); // Debugging
+        
     } catch (IOException e) {
         e.printStackTrace();
     }
 }
+
+
 
 }
